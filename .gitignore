@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Segredos e configuração local
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+ia_config.json
+
+# Dados e bancos
+data/
+databases/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.xls
+backups/
+
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Produto atual
+M49/
+M49.app/
+GereBem/
+nuvem/
