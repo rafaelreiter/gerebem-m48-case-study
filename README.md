@@ -2,6 +2,8 @@
 
 Portfólio técnico de **Rafael Reiter** sobre a versão M48 de um gerenciador desktop para salões de beleza, criada antes da evolução do produto para o GereBem.
 
+Rafael é graduando em Gestão Empresarial e Negócios pela Faculdade de Tecnologia de São Paulo e possui experiência empreendendo em diferentes setores. Seu trabalho combina visão de negócio, desenvolvimento de sistemas e uso coordenado de diferentes modelos de inteligência artificial.
+
 > Este repositório é uma vitrine técnica. Não contém bancos, clientes, CPFs, telefones, e-mails, credenciais ou o código comercial atual do GereBem.
 
 ## O desafio
@@ -80,14 +82,24 @@ O objetivo desta evolução não foi apenas adicionar funções. Foi aprender co
 python -m unittest discover -s tests -v
 ```
 
+## Como posso ajudar
+
+- Diagnosticar processos manuais ou desorganizados.
+- Desenvolver sistemas de gestão e aplicações web sob medida.
+- Automatizar tarefas repetitivas e fluxos de informação.
+- Estruturar e validar MVPs de novos produtos.
+- Aplicar IA a problemas reais de atendimento, análise e operação.
+
 ## Competências demonstradas
 
-Python · arquitetura modular · regras de negócio · SQLite · Flask · testes · automação · integração com IA · evolução de produto · documentação técnica
+Gestão empresarial · empreendedorismo · Python · arquitetura modular · regras de negócio · SQLite · Flask · testes · automação · integração com IA · evolução de produto · documentação técnica
 
 ## Contato
 
 - [LinkedIn — Rafael Reiter](https://www.linkedin.com/in/rafaelreiter/)
 - [GereBem](https://www.gerebem.com.br/)
+
+Se sua empresa possui um processo manual, uma planilha que se tornou complexa ou uma ideia de produto, entre em contato pelo LinkedIn para uma conversa inicial.
 
 ## Uso do código
 
