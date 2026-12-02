@@ -1,3 +1,7 @@
+> **O projeto evoluiu:** hoje o [GereBem](https://www.gerebem.com.br/) é um SaaS em operação com clientes ativos, lançado no mercado em 2026. Este repositório documenta sua origem técnica em 2024.
+>
+> [Portfólio com soluções e evidências](https://rafael-reiter-ia-portfolio.rafaelreiter.chatgpt.site) · [TCC em IA — nota 10](https://rafael-reiter-ia-portfolio.rafaelreiter.chatgpt.site/assets/Rafael-Reiter-TCC-IA-GereBem.pdf) · [Dados sintéticos e análise do estudo](https://rafael-reiter-ia-portfolio.rafaelreiter.chatgpt.site/assets/avaliacao-ia-relatorios.zip)
+
 # M48 — estudo de caso de um sistema de gestão
 
 Portfólio técnico de **Rafael Reiter** sobre a versão M48 de um gerenciador desktop para salões de beleza, criada antes da evolução do produto para o GereBem.
